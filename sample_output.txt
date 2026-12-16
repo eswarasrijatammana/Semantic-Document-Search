@@ -1,0 +1,73 @@
+Loaded 8 workshops.
+
+Query: Python for Data Analysis
+WS001 | 0.6390 | Python for Data Analysis
+WS004 | 0.1066 | SQL Essentials for Beginners
+WS002 | 0.1043 | Deep Learning for Image Recognition
+
+Query: analyzing information with Python
+WS001 | 0.3651 | Python for Data Analysis
+WS007 | 0.1690 | Vector Search with FAISS (VEC-204)
+WS006 | 0.1213 | Cybersecurity Fundamentals
+
+Query: neurel network image clasification
+WS002 | 0.2085 | Deep Learning for Image Recognition
+WS006 | 0.1213 | Cybersecurity Fundamentals
+WS001 | 0.0000 | Python for Data Analysis
+
+Query: best places to eat pizza
+No result displayed: top score is below the illustrative relevance threshold (0.15).
+Highest candidate: WS006 | 0.1085 | Cybersecurity Fundamentals
+
+Query: VEC-204
+WS007 | 0.4781 | Vector Search with FAISS (VEC-204)
+WS001 | 0.0000 | Python for Data Analysis
+WS002 | 0.0000 | Deep Learning for Image Recognition
+
+Query: deploy a web service in containers
+WS008 | 0.2449 | Web APIs with Flask
+WS003 | 0.2236 | Cloud Deployment with Docker
+WS007 | 0.0690 | Vector Search with FAISS (VEC-204)
+
+--- Relevant, unrelated and paraphrase checks ---
+
+Query: recognize objects in photographs
+No result displayed: top score is below the illustrative relevance threshold (0.15).
+Highest candidate: WS002 | 0.1043 | Deep Learning for Image Recognition
+
+Query: run applications in isolated containers
+WS003 | 0.2449 | Cloud Deployment with Docker
+WS008 | 0.0894 | Web APIs with Flask
+WS001 | 0.0000 | Python for Data Analysis
+
+Query: find nearest neighbors in vector space
+WS007 | 0.2070 | Vector Search with FAISS (VEC-204)
+WS003 | 0.0745 | Cloud Deployment with Docker
+WS001 | 0.0000 | Python for Data Analysis
+
+Query: pizza restaurants near me
+No result displayed: top score is below the illustrative relevance threshold (0.15).
+Highest candidate: WS001 | 0.0000 | Python for Data Analysis
+
+Query: identify objects and classify images
+WS002 | 0.4663 | Deep Learning for Image Recognition
+WS005 | 0.1826 | Responsible AI and Model Evaluation
+WS001 | 0.1633 | Python for Data Analysis
+
+Query: recognize things in photos
+No result displayed: top score is below the illustrative relevance threshold (0.15).
+Highest candidate: WS003 | 0.0913 | Cloud Deployment with Docker
+
+--- Insert, replace, query, delete ---
+Starting index size: 8
+Inserted WS009, index size: 9
+Inserted WS010, index size: 10
+Replaced WS010, index size: 10
+Query 'autonomous drone missions': [('WS010', 0.5774), ('WS001', 0.0), ('WS002', 0.0)]
+Deleted WS010: True | index size: 9
+Query 'autonomous drone missions': [('WS001', 0.0), ('WS002', 0.0), ('WS003', 0.0)]
+
+--- Delete an original record ---
+Query 'cybersecurity digital threats': [('WS006', 0.4201), ('WS001', 0.0), ('WS002', 0.0)]
+Deleted WS006: True | index size: 8
+Query 'cybersecurity digital threats': [('WS001', 0.0), ('WS002', 0.0), ('WS003', 0.0)]

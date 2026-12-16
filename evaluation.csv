@@ -1,0 +1,4 @@
+Test,Expected behavior,Actual behavior
+T01,Eight records have IDs and metadata; search returns ordered IDs and scores.,"6 unit tests ran and passed, including the metadata and score ordering checks."
+T02,Upsert and deletion are verified by a query; zero vectors are handled.,"Upsert, delete, deleted-record query and empty/zero-overlap tests passed. Demo index size went 8, 9, 10, 10, 9, then 8; deleted records were not returned."
+T03,"Six query outcomes are documented, including a paraphrase and unrelated query.","Executed six queries. Exact: WS001 (0.6390); paraphrase: WS001 (0.3651); misspelling: WS002 (0.2085); out-of-domain: WS006 highest (0.1085), suppressed by 0.15 display threshold; rare code: WS007 (0.4781); container deployment: WS008 (0.2449), WS003 (0.2236)."

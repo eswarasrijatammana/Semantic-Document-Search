@@ -1,0 +1,11 @@
+test_delete_removes_record_and_vector (test_search_engine.SearchEngineTests.test_delete_removes_record_and_vector) ... ok
+test_deleted_record_not_returned_by_query (test_search_engine.SearchEngineTests.test_deleted_record_not_returned_by_query) ... ok
+test_eight_records_have_metadata (test_search_engine.SearchEngineTests.test_eight_records_have_metadata) ... ok
+test_empty_and_zero_overlap_queries (test_search_engine.SearchEngineTests.test_empty_and_zero_overlap_queries) ... ok
+test_search_returns_ordered_scores (test_search_engine.SearchEngineTests.test_search_returns_ordered_scores) ... ok
+test_upsert_replaces_stable_id (test_search_engine.SearchEngineTests.test_upsert_replaces_stable_id) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

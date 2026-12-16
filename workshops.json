@@ -1,0 +1,58 @@
+[
+  {
+    "id": "WS001",
+    "title": "Python for Data Analysis",
+    "category": "Data Science",
+    "date": "2027-01-12",
+    "description": "Learn Python programming for cleaning datasets, analyzing tables, and creating visual reports with pandas and NumPy."
+  },
+  {
+    "id": "WS002",
+    "title": "Deep Learning for Image Recognition",
+    "category": "Artificial Intelligence",
+    "date": "2027-01-19",
+    "description": "Build neural network models that identify objects and classify images using convolutional neural networks."
+  },
+  {
+    "id": "WS003",
+    "title": "Cloud Deployment with Docker",
+    "category": "Cloud Computing",
+    "date": "2027-02-02",
+    "description": "Package applications in containers and deploy reproducible services using Docker and basic cloud workflows."
+  },
+  {
+    "id": "WS004",
+    "title": "SQL Essentials for Beginners",
+    "category": "Database",
+    "date": "2027-02-09",
+    "description": "Practice relational database queries, filtering, joins, grouping, and managing structured records with SQL."
+  },
+  {
+    "id": "WS005",
+    "title": "Responsible AI and Model Evaluation",
+    "category": "Artificial Intelligence",
+    "date": "2027-02-16",
+    "description": "Explore fairness, explainability, bias checks, and evaluation methods for trustworthy machine learning systems."
+  },
+  {
+    "id": "WS006",
+    "title": "Cybersecurity Fundamentals",
+    "category": "Security",
+    "date": "2027-03-01",
+    "description": "Understand common digital threats, secure authentication, network safety, and practical ways to protect information."
+  },
+  {
+    "id": "WS007",
+    "title": "Vector Search with FAISS (VEC-204)",
+    "category": "Information Retrieval",
+    "date": "2027-03-08",
+    "description": "Create similarity search over dense vectors, compare nearest neighbors, and build a small retrieval index. Course code VEC-204."
+  },
+  {
+    "id": "WS008",
+    "title": "Web APIs with Flask",
+    "category": "Web Development",
+    "date": "2027-03-15",
+    "description": "Design REST endpoints, process JSON requests, and connect a lightweight Flask backend to client applications."
+  }
+]
